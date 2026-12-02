@@ -256,3 +256,8 @@ footer { text-align: center; color: var(--muted); padding: 64px 24px 40px; font-
 
 .nav nav { justify-content: center; }
 @media (max-width: 760px) { .nav { padding: 12px 8px; } .nav nav { gap: 10px; flex-wrap: nowrap; } .nav nav a { font-size: 0.78rem; } }
+
+.talks.media li div img.inline { display: block; width: 100%; max-width: 440px; height: auto; max-height: none; margin-top: 10px; border-radius: 10px; border: 1px solid var(--line); }
+
+.talks.media li > img { width: 120px; height: 160px; object-position: center 30%; }
+@media (max-width: 760px) { .talks.media li > img { width: 96px; height: 128px; } }
